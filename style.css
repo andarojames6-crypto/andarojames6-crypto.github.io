@@ -99,6 +99,16 @@ p{margin:0}
 .legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:8px}
 @media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:6px}.tick.alt{display:none}.blk{font-size:0;padding:0}}
 
+/* intro video */
+.meet-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:36px 64px;align-items:center}
+.vid{position:relative;border-radius:16px;overflow:hidden;background:var(--navy);box-shadow:0 16px 40px rgba(23,37,78,.25);border:3px solid var(--navy)}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:9999px;border:0;background:var(--lav);cursor:pointer;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:transform .2s}
+.play:hover{transform:scale(1.06)}
+.play span{width:0;height:0;border-left:24px solid var(--navy);border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
+.vid.playing .play{display:none}
+@media(max-width:860px){.meet-grid{grid-template-columns:minmax(0,1fr)}.play{width:68px;height:68px}}
+
 /* service tiles */
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .tile{background:#fff;border-radius:12px;padding:28px;box-shadow:0 2px 8px rgba(23,37,78,.08);display:flex;flex-direction:column;gap:10px}

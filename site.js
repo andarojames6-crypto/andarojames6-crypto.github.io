@@ -45,6 +45,14 @@
     place();
   }
 
+  // Intro video: big play button, hidden once playing
+  const vid = document.getElementById('intro');
+  if (vid) {
+    const box = vid.parentElement;
+    box.querySelector('.play').addEventListener('click', () => { vid.play(); });
+    vid.addEventListener('play', () => { box.classList.add('playing'); vid.controls = true; });
+  }
+
   // Contact form: no server on GitHub Pages, so it opens the visitor's email app with the message filled in.
   const form = document.getElementById('enquiry');
   if (form) {

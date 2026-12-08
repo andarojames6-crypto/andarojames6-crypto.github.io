@@ -1,2 +1,5 @@
-# andarojames6-crypto.github.io
-James Andaro, Virtual Assistant - website
+# James Andaro, Virtual Assistant
+
+Static website hosted on GitHub Pages: https://andarojames6-crypto.github.io/
+
+Edit the HTML pages directly, or regenerate them with build.py.

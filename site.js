@@ -68,7 +68,7 @@
         '',
         v('f-msg')
       ].join('\n');
-      window.location.href = `mailto:andaro.jame6@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:andaro.james6@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       const msg = document.getElementById('formmsg');
       msg.style.display = 'block';
     });

@@ -1,4 +1,4 @@
-# James Andaro, AI Automation & CRM Specialist
+# James Andaro, Executive Virtual Assistant
 
 Static website hosted on GitHub Pages: https://andarojames6-crypto.github.io/
 
